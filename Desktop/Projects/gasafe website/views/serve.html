@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Servicing | Book Technicians</title>
+    <!-- Keep these scripts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Add this link -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Keep your tailwind config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'safety-orange': '#FF6B35',
+                        'navy-blue': '#0A2342',
+                        'light-blue': '#1B98E0',
+                    }
+                }
+            }
+        }
+    </script>
+    		<link rel="icon" href="favicon.png" type="image/x-icon" />
+</head>
+	
+<body class="bg-gray-50">
+    
+   <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="bg-safety-orange p-2 rounded-full">
+                        <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+                    </div>
+                    <a href="/" class="text-xl font-bold text-navy-blue">GaSafe</a>
+                </div>
+                
+                <div class="hidden md:flex space-x-6">
+                    <a href="/" class="text-navy-blue hover:text-safety-orange font-medium">Home</a>
+                    <a href="/product" class="text-navy-blue hover:text-safety-orange font-medium">GaSafe Monitor</a>
+                    <a href="/edu" class="text-navy-blue hover:text-safety-orange font-medium">Education Hub</a>
+                    <a href="/serve" class="text-safety-orange font-medium">Servicing</a>
+                    <a href="/help" class="text-navy-blue hover:text-safety-orange font-medium">Emergency</a>
+                    <a href="/about" class="text-navy-blue hover:text-safety-orange font-medium">About Us</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="menuToggle" class="text-navy-blue focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+                <a href="/" class="block text-navy-blue hover:text-safety-orange font-medium">Home</a>
+                <a href="/product" class="block text-navy-blue hover:text-safety-orange font-medium">GaSafe Monitor</a>
+                <a href="/edu" class="block text-navy-blue hover:text-safety-orange font-medium">Education Hub</a>
+                <a href="/serve" class="block text-navy-blue hover:text-safety-orange font-medium">Servicing</a>
+                <a href="/help" class="block text-navy-blue hover:text-safety-orange font-medium">Emergency</a>
+                <a href="/about" class="block text-navy-blue hover:text-safety-orange font-medium">About Us</a>
+            </div>
+        </div>
+    </nav>
+<!-- Servicing Portal -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-navy-blue mb-4">Servicing Portal</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Book certified technicians for your gas cylinder maintenance and servicing.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8 mb-12">
+                <div class="w-full lg:w-1/2">
+                    <div class="bg-gray-50 p-6 rounded-lg shadow-sm">
+                        <h3 class="text-xl font-bold text-navy-blue mb-4">Book a Service</h3>
+                        
+                        <form>
+               <div class="mb-4 w-full">
+                <label class="block text-gray-700 mb-2" for="name">Full Name</label>
+                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue">
+              </div>
+              <div class="mb-4 w-full">
+                <label class="block text-gray-700 mb-2" for="serviceType">Service Type</label>
+                <select id="serviceType" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+                  <option>Regular Maintenance Check</option>
+                  <option>Leak Detection Test</option>
+                  <option>Regulator Replacement</option>
+                  <option>Cylinder Inspection</option>
+                  <option>Emergency Check</option>
+                </select>
+              </div>
+              <div class="mb-4 w-full">
+                <label class="block text-gray-700 mb-2" for="serviceDate">Preferred Date</label>
+                <input type="date" id="serviceDate" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+              </div>
+              <div class="mb-4 w-full">
+                <label class="block text-gray-700 mb-2" for="serviceTime">Preferred Time</label>
+                <select id="serviceTime" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+                  <option>Morning (8am - 12pm)</option>
+                  <option>Afternoon (12pm - 4pm)</option>
+                  <option>Evening (4pm - 7pm)</option>
+                </select>
+              </div>
+              <div class="mb-4 w-full">
+                <label class="block text-gray-700 mb-2" for="phone">Phone Number</label>
+                <input type="tel" id="phone" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue">
+              </div>
+              <div class="mb-4 w-full">
+                <label class="block text-gray-700 mb-2" for="serviceRegion">Region</label>
+                <select id="serviceRegion" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+                  <option>Greater Accra</option>
+                  <option>Ashanti</option>
+                  <option>Western North</option>
+                  <option>Western</option>
+                  <option>Eastern</option>
+                  <option>Central</option>
+                  <option>Volta</option>
+                  <option>Oti</option>
+                  <option>Bono East</option>
+                  <option>Bono</option>
+                  <option>Ahafo</option>
+                  <option>Northern</option>
+                  <option>Savannah</option>
+                  <option>Upper East</option>
+                  <option>Upper West</option>
+                  <option>North East</option>
+                </select>
+                <p class="mb-2 ml-2 text-xl text-green-500" id="message"></p>
+              </div>
+                            <div>
+   <!-- Book Appointment Button -->
+<button type="button" id="button" onclick="book()" class="w-full bg-safety-orange hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full transition duration-300">
+    Book Appointment
+</button>
+<script>
+  function book(){
+    var btn=document.querySelector('button#button');
+    var m=document.querySelector('p#message');
+    var type,date,time,region;
+    type=document.querySelector('select#serviceType').value;
+    date=document.querySelector('input#serviceDate').value.toString();
+    phone=document.querySelector('input#phone').value;
+    name=document.querySelector('input#name').value;
+    time=document.querySelector("select#serviceTime").value;
+    region=document.querySelector('select#serviceRegion').value;
+    var obj={
+      t:type,
+      d:date,
+      T:time,
+      P:phone,
+      n:name,
+      r:region
+    }
+    fetch('/booking',{
+      method:'POST',
+      headers:{
+        'content-type':'application/json',
+        'status':200
+      },
+      body:JSON.stringify(obj)
+    })
+    .then(response=>response.json())
+    .then((data)=>{
+       if(data && data.message && data.success){
+        btn.style.display='none';
+        console.log(data.message);
+        m.innerText='Your message has been recieved.';
+      } else {
+        m.innerText='Error: Your booking could not be sent. Please try again later.';
+        m.classList.remove('text-green-500');
+        m.classList.add('text-red-500');
+      }
+    })
+    .catch(err=>console.log(err))
+  }
+      document.addEventListener('DOMContentLoaded',()=>{
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuToggle && mobileMenu){
+      menuToggle.addEventListener('click',() =>{
+        mobileMenu.classList.toggle('hidden')
+      })
+    }
+  });
+</script>
+             </section> 
+<!-- Footer -->
+  <footer class="bg-navy-blue text-white pt-12 mt-8 pb-6">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <div class="bg-safety-orange p-2 rounded-full">
+              <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+            </div>
+            <div class="text-xl font-bold">GaSafe</div>
+          </div>
+          <p class="text-gray-300 mb-4">
+            Empowering safer homes in Ghana through technology and education.
+          </p>
+          <div class="flex space-x-4">
+            <a href="/" class="text-gray-300 hover:text-white transition duration-300">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="text-gray-300 hover:text-white transition duration-300">
+              <i class="fab fa-instagram"></i>
+            </a>
+          </div>
+        </div>
+       
+      </div>
+      <p class="text-center text-gray-400">&copy; 2025 GaSafe. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

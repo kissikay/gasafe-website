@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Emergency | GaSafe Hotlines</title>
+		<!-- Meta and External Resources -->
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		/>
+		<link rel="stylesheet" href="style.css" />
+
+		<!-- Tailwind Configuration -->
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							'safety-orange': '#FF6B35',
+							'navy-blue': '#0A2342',
+							'light-blue': '#1B98E0',
+						},
+					},
+				},
+			};
+		</script>
+				<link rel="icon" href="/public/images/favicon.png" type="image/x-icon" />
+	</head>
+	<body class="bg-gray-50">
+		<!-- Navigation Bar -->
+		<nav class="bg-white shadow-md sticky top-0 z-50">
+			<div class="container mx-auto px-4 py-3">
+				<div class="flex justify-between items-center">
+					<!-- Logo -->
+					<div class="flex items-center space-x-2">
+						<div class="bg-safety-orange p-2 rounded-full">
+							<i class="fas fa-fire-extinguisher text-white text-xl"></i>
+						</div>
+						<a href="/" class="text-xl font-bold text-navy-blue"
+							>GaSafe</a
+						>
+					</div>
+
+					<!-- Desktop Menu -->
+					<div class="hidden md:flex space-x-6">
+						<a
+							href="/"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Home</a
+						>
+						<a
+							href="/product"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>GaSafe Monitor</a
+						>
+						<a
+							href="/edu"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Education Hub</a
+						>
+						<a
+							href="/serve"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Servicing</a
+						>
+						<a href="/help" class="text-safety-orange font-medium"
+							>Emergency</a
+						>
+						<a
+							href="/about"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>About Us</a
+						>
+					</div>
+
+					<!-- Mobile Menu Button -->
+					<div class="md:hidden">
+						<button id="menuToggle" class="text-navy-blue focus:outline-none">
+							<i class="fas fa-bars text-2xl"></i>
+						</button>
+					</div>
+				</div>
+
+				<!-- Mobile Menu -->
+				<div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+					<a
+						href="/"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Home</a
+					>
+					<a
+						href="/product"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>GaSafe Monitor</a
+					>
+					<a
+						href="/edu"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Education Hub</a
+					>
+					<a
+						href="/serve"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Servicing</a
+					>
+					<a
+						href="/help"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Emergency</a
+					>
+					<a
+						href="/about"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>About Us</a
+					>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Emergency Section -->
+		<section class="py-16 bg-red-50">
+			<div class="container mx-auto px-4">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold text-navy-blue mb-4">
+						Emergency Resources
+					</h2>
+					<p class="text-gray-600 max-w-2xl mx-auto">
+						What to do in case of a gas leak emergency.
+					</p>
+				</div>
+
+				<div
+					class="bg-white rounded-xl shadow-lg overflow-hidden mb-12 md:flex"
+				>
+					<!-- Emergency Steps -->
+					<div
+						class="md:w-1/2 bg-safety-orange p-8 text-white flex items-center"
+					>
+						<div>
+							<h3 class="text-2xl font-bold mb-4">Gas Leak Emergency Steps</h3>
+							<p class="mb-6">
+								If you smell gas or suspect a leak, follow these steps
+								immediately:
+							</p>
+
+							<div class="flex items-center mb-4">
+								<div
+									class="bg-white text-safety-orange rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4"
+								>
+									1
+								</div>
+								<span class="font-medium"
+									>Turn off the gas supply at the cylinder</span
+								>
+							</div>
+
+							<div class="flex items-center mb-4">
+								<div
+									class="bg-white text-safety-orange rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4"
+								>
+									2
+								</div>
+								<span class="font-medium"
+									>Extinguish all flames and don't switch electrical
+									devices</span
+								>
+							</div>
+
+							<div class="flex items-center mb-4">
+								<div
+									class="bg-white text-safety-orange rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4"
+								>
+									3
+								</div>
+								<span class="font-medium"
+									>Open doors and windows for ventilation</span
+								>
+							</div>
+
+							<div class="flex items-center mb-4">
+								<div
+									class="bg-white text-safety-orange rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4"
+								>
+									4
+								</div>
+								<span class="font-medium">Evacuate everyone from the area</span>
+							</div>
+
+							<div class="flex items-center">
+								<div
+									class="bg-white text-safety-orange rounded-full w-10 h-10 flex items-center justify-center font-bold mr-4"
+								>
+									5
+								</div>
+								<span class="font-medium"
+									>Call emergency services from a safe distance</span
+								>
+							</div>
+						</div>
+					</div>
+
+					<!-- Emergency Contacts -->
+					<div class="md:w-1/2 p-8 emergency-card">
+						<h3 class="text-2xl font-bold text-navy-blue mb-4">
+							Emergency Contacts
+						</h3>
+						<p class="text-gray-600 mb-6">
+							Save these numbers in your phone for quick access:
+						</p>
+
+						<div class="space-y-4">
+							<div class="flex items-center p-4 bg-red-100 rounded-lg">
+								<div
+									class="bg-red-500 text-white rounded-full w-12 h-12 flex items-center justify-center mr-4"
+								>
+									<i class="fas fa-phone-alt"></i>
+								</div>
+								<div>
+									<div class="font-bold">National Fire Service</div>
+									<div class="text-xl font-bold text-red-600">999 or 192</div>
+								</div>
+							</div>
+
+							<div class="flex items-center p-4 bg-blue-100 rounded-lg">
+								<div
+									class="bg-blue-500 text-white rounded-full w-12 h-12 flex items-center justify-center mr-4"
+								>
+									<i class="fas fa-phone-alt"></i>
+								</div>
+								<div>
+									<div class="font-bold">National Petroleum Authority</div>
+									<div class="text-xl font-bold text-blue-600">
+										030 255 0333
+									</div>
+								</div>
+							</div>
+
+							<div class="flex items-center p-4 bg-green-100 rounded-lg">
+								<div
+									class="bg-green-500 text-white rounded-full w-12 h-12 flex items-center justify-center mr-4"
+								>
+									<i class="fas fa-phone-alt"></i>
+								</div>
+								<div>
+									<div class="font-bold">GaSafe Emergency Line</div>
+									<div class="text-xl font-bold text-green-600">
+										0500 123 456
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<div class="mt-6">
+							<button
+								onclick="window.location.href='tel:+233243082433';"
+								class="w-full bg-safety-orange hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full transition duration-300 flex items-center justify-center"
+							>
+								<i class="fas fa-phone-alt mr-2"></i> Call Emergency Now
+							</button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Footer (partially shown, finish if needed) -->
+		<footer class="bg-navy-blue text-white pt-12 mt-8 pb-6">
+			<div class="container mx-auto px-4">
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+					<div>
+						<div class="flex items-center space-x-2 mb-4">
+							<div class="bg-safety-orange p-2 rounded-full">
+								<i class="fas fa-fire-extinguisher text-white text-xl"></i>
+							</div>
+							<div class="text-xl font-bold">GaSafe</div>
+						</div>
+						<p class="text-gray-300 mb-4">
+							Empowering safer homes in Ghana through technology and education.
+						</p>
+						<div class="flex space-x-4">
+							<a
+								href="/"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-facebook-f"></i>
+							</a>
+							<a
+								href="#"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-twitter"></i>
+							</a>
+							<a
+								href="#"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-instagram"></i>
+							</a>
+						</div>
+					</div>
+					<!-- Additional footer columns here -->
+				</div>
+				<p class="text-center text-gray-400">
+					&copy; 2025 GaSafe. All rights reserved.
+				</p>
+			</div>
+		</footer>
+		<script>
+			document.addEventListener('DOMContentLoaded', () => {
+				// Mobile Menu Toggle
+				const menuToggle = document.getElementById('menuToggle');
+				const mobileMenu = document.getElementById('mobileMenu');
+				if (menuToggle && mobileMenu) {
+					menuToggle.addEventListener('click', () => {
+						mobileMenu.classList.toggle('hidden');
+					});
+				}
+			});
+		</script>
+	</body>
+</html>

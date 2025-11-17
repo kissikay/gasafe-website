@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Education Hub | GaSafe Quiz and More</title>
+		<!-- Keep these scripts -->
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		/>
+
+		<!-- Add this link -->
+		<link rel="stylesheet" href="style.css" />
+
+		<!-- Keep your tailwind config -->
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							'safety-orange': '#FF6B35',
+							'navy-blue': '#0A2342',
+							'light-blue': '#1B98E0',
+						},
+					},
+				},
+			};
+		</script>
+				<link rel="icon" href="favicon.png" type="image/x-icon" />
+	</head>
+
+	<body class="bg-gray-50">
+		<!-- Navigation -->
+		<nav class="bg-white shadow-md sticky top-0 z-50">
+			<div class="container mx-auto px-4 py-3">
+				<div class="flex justify-between items-center">
+					<div class="flex items-center space-x-2">
+						<div class="bg-safety-orange p-2 rounded-full">
+							<i class="fas fa-fire-extinguisher text-white text-xl"></i>
+						</div>
+						<a href="/" class="text-xl font-bold text-navy-blue"
+							>GaSafe</a
+						>
+					</div>
+
+					<div class="hidden md:flex space-x-6">
+						<a
+							href="/"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Home</a
+						>
+						<a
+							href="/product"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>GaSafe Monitor</a
+						>
+						<a href="/edu" class="text-safety-orange font-medium"
+							>Education Hub</a
+						>
+						<a
+							href="/serve"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Servicing</a
+						>
+						<a
+							href="/help"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Emergency</a
+						>
+						<a
+							href="/about"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>About Us</a
+						>
+					</div>
+
+					<div class="md:hidden">
+						<button id="menuToggle" class="text-navy-blue focus:outline-none">
+							<i class="fas fa-bars text-2xl"></i>
+						</button>
+					</div>
+				</div>
+
+				<!-- Mobile Menu -->
+				<div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+					<a
+						href="/"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Home</a
+					>
+					<a
+						href="/product"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>GaSafe Monitor</a
+					>
+					<a
+						href="/edu"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Education Hub</a
+					>
+					<a
+						href="/serve"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Servicing</a
+					>
+					<a
+						href="/help"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Emergency</a
+					>
+					<a
+						href="/about"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>About Us</a
+					>
+				</div>
+			</div>
+		</nav>
+		<!-- Education Hub -->
+		<section class="py-16 bg-gray-50">
+			<div class="container mx-auto px-4">
+				<div class="text-center mb-12">
+					<h2 class="text-3xl font-bold text-navy-blue mb-4">Education Hub</h2>
+					<p class="text-gray-600 max-w-2xl mx-auto">
+						Learn how to use gas cylinders safely with our interactive
+						resources.
+					</p>
+				</div>
+
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+					<!-- Video Tutorials -->
+					<div
+						class="bg-white rounded-lg shadow-md overflow-hidden safety-tip-card"
+					>
+						<div class="relative pb-[56.25%] bg-gray-200">
+							<div class="absolute inset-0 flex items-center justify-center">
+								<i
+									class="fas fa-play-circle text-5xl text-safety-orange opacity-70"
+								></i>
+							</div>
+						</div>
+						<div class="p-6">
+							<h3 class="text-xl font-bold text-navy-blue mb-2">
+								Safe Storage Practices
+							</h3>
+							<p class="text-gray-600 mb-4">
+								Learn where and how to store your gas cylinder properly.
+							</p>
+							<a
+								href="https://www.youtube.com/watch?v=4APiYxdEojQ"
+								class="text-safety-orange font-medium hover:underline"
+								>Watch Video →</a
+							>
+						</div>
+					</div>
+
+					<!-- Downloadable Guide -->
+					<div
+						class="bg-white rounded-lg shadow-md overflow-hidden safety-tip-card"
+					>
+						<div class="h-48 bg-gray-200 flex items-center justify-center">
+							<i class="fas fa-file-pdf text-5xl text-red-500 opacity-70"></i>
+						</div>
+						<div class="p-6">
+							<h3 class="text-xl font-bold text-navy-blue mb-2">
+								Gas Safety Manual
+							</h3>
+							<p class="text-gray-600 mb-4">
+								Download our comprehensive guide.
+							</p>
+							<div class="flex space-x-4">
+								<a
+									href="https://ehs.fiu.edu/_assets/docs/industrial-safety/compressed-gas-cylinders-safety-manual.pdf"
+									class="text-safety-orange font-medium hover:underline"
+									>English</a
+								>
+							</div>
+						</div>
+					</div>
+					<!-- Myth Busting -->
+					<div
+						class="bg-white rounded-lg shadow-md overflow-hidden safety-tip-card"
+					>
+						<div class="h-48 bg-gray-200 flex items-center justify-center">
+							<i
+								class="fas fa-question-circle text-5xl text-light-blue opacity-70"
+							></i>
+						</div>
+						<div class="p-6">
+							<h3 class="text-xl font-bold text-navy-blue mb-2">
+								Myth: Stones on Cylinders
+							</h3>
+							<p class="text-gray-600 mb-4">
+								Why placing stones on cylinders is dangerous and ineffective.
+							</p>
+							<a
+								href="/myth"
+								class="text-safety-orange font-medium hover:underline"
+								>Read More →</a
+							>
+						</div>
+					</div>
+				</div>
+
+				<!-- Quiz Section -->
+				<div class="bg-white rounded-lg shadow-lg p-6 md:p-8">
+					<h3 class="text-2xl font-bold text-navy-blue mb-6 text-center">
+						Gas Cylinder Safety Quiz
+					</h3>
+
+					<div id="quizContainer">
+						<div id="quizIntro" class="text-center">
+							<p class="text-gray-600 mb-6">
+								Test your knowledge with our 30-second safety assessment
+							</p>
+							<button
+								id="startQuiz"
+								class="bg-safety-orange hover:bg-orange-600 text-white font-bold py-3 px-8 rounded-full transition duration-300"
+							>
+								Start Safety Quiz
+							</button>
+						</div>
+
+						<div id="quizQuestions" class="hidden">
+							<div class="mb-8">
+								<h4
+									id="questionText"
+									class="text-xl font-medium text-navy-blue mb-4"
+								></h4>
+								<div id="quizOptions" class="space-y-3"></div>
+							</div>
+							<div class="flex justify-between">
+								<button
+									id="prevQuestion"
+									class="text-safety-orange font-medium hover:underline hidden"
+								>
+									← Previous
+								</button>
+								<button
+									id="nextQuestion"
+									class="bg-safety-orange hover:bg-orange-600 text-white font-bold py-2 px-6 rounded-full transition duration-300"
+								>
+									Next →
+								</button>
+							</div>
+						</div>
+
+						<div id="quizResults" class="hidden text-center">
+							<h4 class="text-2xl font-bold text-navy-blue mb-4">
+								Quiz Results
+							</h4>
+							<div
+								class="text-5xl font-bold text-safety-orange mb-6"
+								id="quizScore"
+							></div>
+							<p class="text-gray-600 mb-6" id="quizFeedback"></p>
+							<div class="flex flex-col sm:flex-row justify-center gap-4">
+								<button
+									id="retakeQuiz"
+									class="bg-gray-200 hover:bg-gray-300 text-navy-blue font-bold py-2 px-6 rounded-full transition duration-300"
+								>
+									Retake Quiz
+								</button>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		<script>
+			document.addEventListener('DOMContentLoaded', () => {
+				// Mobile Menu Toggle
+				const menuToggle = document.getElementById('menuToggle');
+				const mobileMenu = document.getElementById('mobileMenu');
+				if (menuToggle && mobileMenu) {
+					menuToggle.addEventListener('click', () => {
+						mobileMenu.classList.toggle('hidden');
+					});
+				}
+			});
+			// Quiz Configuration
+			const quizData = [
+				{
+					question: "What's the safest location to store a gas cylinder?",
+					options: [
+						'Under the kitchen sink',
+						'Outdoors in upright position',
+						'In a closed cabinet',
+					],
+					correct: 1,
+				},
+				{
+					question:
+						'How often should you check cylinder connections for leaks?',
+					options: ['Monthly', 'Never', 'Every 6 months'],
+					correct: 0,
+				},
+				{
+					question: 'What should you do if you smell gas?',
+					options: [
+						'Light a match to locate leak',
+						'Turn on exhaust fan',
+						'Open windows and evacuate',
+					],
+					correct: 2,
+				},
+			];
+
+			// Quiz State Management
+			let currentQuestion = 0;
+			let score = 0;
+			let selectedAnswers = new Array(quizData.length).fill(-1);
+
+			// DOM Elements
+			const quizIntro = document.getElementById('quizIntro');
+			const quizQuestions = document.getElementById('quizQuestions');
+			const questionText = document.getElementById('questionText');
+			const quizOptions = document.getElementById('quizOptions');
+			const prevButton = document.getElementById('prevQuestion');
+			const nextButton = document.getElementById('nextQuestion');
+			const quizResults = document.getElementById('quizResults');
+			const quizScore = document.getElementById('quizScore');
+			const quizFeedback = document.getElementById('quizFeedback');
+
+			// Quiz Controls
+			document.getElementById('startQuiz').addEventListener('click', () => {
+				quizIntro.classList.add('hidden');
+				quizQuestions.classList.remove('hidden');
+				showQuestion(currentQuestion);
+			});
+
+			function showQuestion(index) {
+				const question = quizData[index];
+				questionText.textContent = question.question;
+				quizOptions.innerHTML = '';
+
+				question.options.forEach((option, i) => {
+					const button = document.createElement('button');
+					button.className = `w-full text-left p-3 rounded-lg transition bg-gray-100 hover:bg-gray-200 mb-2`;
+					button.textContent = option;
+
+					// Show selection state if already answered
+					if (selectedAnswers[index] === i) {
+						button.classList.add(
+							question.correct === i ? 'bg-green-200' : 'bg-red-200',
+						);
+					}
+
+					button.addEventListener('click', () => handleAnswer(i));
+					quizOptions.appendChild(button);
+				});
+
+				prevButton.classList.toggle('hidden', index === 0);
+				nextButton.disabled = selectedAnswers[index] === -1;
+				nextButton.classList.toggle(
+					'bg-gray-400',
+					selectedAnswers[index] === -1,
+				);
+				nextButton.classList.toggle(
+					'bg-safety-orange',
+					selectedAnswers[index] !== -1,
+				);
+				nextButton.textContent =
+					index === quizData.length - 1 ? 'Finish →' : 'Next →';
+			}
+
+			function handleAnswer(selectedIndex) {
+				const question = quizData[currentQuestion];
+				selectedAnswers[currentQuestion] = selectedIndex;
+
+				// Update button styles
+				quizOptions.childNodes.forEach((button, i) => {
+					button.disabled = true;
+					if (i === question.correct) {
+						button.classList.add('bg-green-200');
+					} else if (i === selectedIndex) {
+						button.classList.add('bg-red-200');
+					}
+				});
+
+				nextButton.disabled = false;
+				nextButton.classList.remove('bg-gray-400');
+				nextButton.classList.add('bg-safety-orange');
+			}
+
+			prevButton.addEventListener('click', () => {
+				if (currentQuestion > 0) showQuestion(--currentQuestion);
+			});
+
+			nextButton.addEventListener('click', () => {
+				if (currentQuestion < quizData.length - 1) {
+					showQuestion(++currentQuestion);
+				} else {
+					score = selectedAnswers.reduce(
+						(acc, ans, index) =>
+							acc + (ans === quizData[index].correct ? 1 : 0),
+						0,
+					);
+					showResults();
+				}
+			});
+
+			function showResults() {
+				quizQuestions.classList.add('hidden');
+				quizResults.classList.remove('hidden');
+				quizScore.textContent = `${score}/${quizData.length}`;
+
+				switch (score) {
+					case 3:
+						quizFeedback.textContent = "Excellent! You're safety certified!";
+						break;
+					case 2:
+						quizFeedback.textContent =
+							'Nice work! Just a bit more review needed.';
+						break;
+					case 1:
+						quizFeedback.textContent =
+							'Not bad, but be sure to go over the safety tips again.';
+						break;
+					case 0:
+					default:
+						quizFeedback.textContent = 'Stop messing around, Christian!';
+						break;
+				}
+			}
+
+			document.getElementById('retakeQuiz').addEventListener('click', () => {
+				currentQuestion = 0;
+				score = 0;
+				selectedAnswers.fill(-1);
+				quizResults.classList.add('hidden');
+				quizIntro.classList.remove('hidden');
+			});
+		</script>
+		<!-- Footer -->
+		<footer class="bg-navy-blue text-white pt-12 mt-8 pb-6">
+			<div class="container mx-auto px-4">
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+					<div>
+						<div class="flex items-center space-x-2 mb-4">
+							<div class="bg-safety-orange p-2 rounded-full">
+								<i class="fas fa-fire-extinguisher text-white text-xl"></i>
+							</div>
+							<div class="text-xl font-bold">GaSafe</div>
+						</div>
+						<p class="text-gray-300 mb-4">
+							Empowering safer homes in Ghana through technology and education.
+						</p>
+						<div class="flex space-x-4">
+							<a
+								href="/"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-facebook-f"></i>
+							</a>
+							<a
+								href="#"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-twitter"></i>
+							</a>
+							<a
+								href="#"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-instagram"></i>
+							</a>
+						</div>
+					</div>
+					<!-- Additional footer columns here -->
+				</div>
+				<p class="text-center text-gray-400">
+					&copy; 2025 GaSafe. All rights reserved.
+				</p>
+			</div>
+		</footer>
+	</body>
+</html>

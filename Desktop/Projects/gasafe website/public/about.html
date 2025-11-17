@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>About Us | Our Team</title>
+    <!-- Keep these scripts -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Add this link -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Keep your tailwind config -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'safety-orange': '#FF6B35',
+                        'navy-blue': '#0A2342',
+                        'light-blue': '#1B98E0',
+                    }
+                }
+            }
+        }
+    </script>
+    		<link rel="icon" href="favicon.png" type="image/x-icon" />
+</head>
+	
+<body class="bg-gray-50">
+    
+   <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="bg-safety-orange p-2 rounded-full">
+                        <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+                    </div>
+                    <a href="index " class="text-xl font-bold text-navy-blue">GaSafe</a>
+                </div>
+                
+                <div class="hidden md:flex space-x-6">
+                    <a href="/" class="text-navy-blue hover:text-safety-orange font-medium">Home</a>
+                    <a href="/product" class="text-navy-blue hover:text-safety-orange font-medium">GaSafe Monitor</a>
+                    <a href="/edu" class="text-navy-blue hover:text-safety-orange font-medium">Education Hub</a>
+                    <a href="/serve" class="text-navy-blue hover:text-safety-orange font-medium">Servicing</a>
+                    <a href="/help" class="text-navy-blue hover:text-safety-orange font-medium">Emergency</a>
+                    <a href="/about" class="text-safety-orange hover:text-safety-orange font-medium">About Us</a>
+                </div>
+                
+                <div class="md:hidden">
+                    <button id="menuToggle" class="text-navy-blue focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+                <a href="/" class="block text-navy-blue hover:text-safety-orange font-medium">Home</a>
+                <a href="/product" class="block text-navy-blue hover:text-safety-orange font-medium">GaSafe Monitor</a>
+                <a href="/edu" class="block text-navy-blue hover:text-safety-orange font-medium">Education Hub</a>
+                <a href="/serve" class="block text-navy-blue hover:text-safety-orange font-medium">Servicing</a>
+                <a href="/help" class="block text-navy-blue hover:text-safety-orange font-medium">Emergency</a>
+                <a href="/about" class="block text-navy-blue hover:text-safety-orange font-medium">About Us</a>
+            </div>
+        </div>
+    </nav>
+ <!-- About Us -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-navy-blue mb-4">About GaSafe Ventures</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto">A safety-first initiative dedicated to reducing gas cylinder hazards in Ghana through technology, education, and community engagement.</p>
+            </div>
+            <div class="flex flex-col lg:flex-row gap-12 mb-16">
+                <div class="lg:w-1/2">
+                    <h3 class="text-2xl font-bold text-navy-blue mb-4">Our Mission</h3>
+                    <p class="text-gray-600 mb-6">We believe every Ghanaian family deserves to use gas cylinders without fear. Our mission is to empower households with affordable safety solutions, proper education, and reliable servicing to prevent gas-related accidents.</p>
+                    
+                    <h3 class="text-2xl font-bold text-navy-blue mb-4">Our Story</h3>
+                    <p class="text-gray-600 mb-6">Founded in 2025 by Britney Bartels and Christian Abban, GaSafe was born after our two founders were inspired to find a solutions for the countless Ghanaians who lose their lives in gas-related incidents yearly.</p>
+                    <p class="text-gray-600">What started as a class project evolved into a real company when we realised the alarming statistics: many burn deaths in Ghana are caused by gas cylinder accidents, most of which could be prevented with proper monitoring and education.</p>
+                </div>
+                
+                <div class="lg:w-1/2">
+                    <img src="../public/images/team.jpg" alt="Our Team" class="rounded-lg shadow-xl w-full">
+                </div>
+            </div>
+            
+            <!-- Team Section
+            <div class="mb-16">
+                <h3 class="text-2xl font-bold text-navy-blue mb-8 text-center">Meet The Team</h3>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"> -->
+                    <!-- Team Member 1 -->
+                    <!-- <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                        <div class="h-48 bg-gray-300 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Team Member" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-navy-blue mb-1">Britney Bartels</h4>
+                            <p class="text-safety-orange text-sm font-medium mb-3">CEO & Co-Founder</p>
+                            <p class="text-gray-600 text-sm">Founder basically.</p>
+                        </div>
+                    </div> -->
+                    
+                    <!-- Team Member 2 -->
+                    <!-- <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                        <div class="h-48 bg-gray-300 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/42.jpg" alt="Team Member" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-navy-blue mb-1">Christian Abban</h4>
+                            <p class="text-safety-orange text-sm font-medium mb-3">CTO & Co-Founder</p>
+                            <p class="text-gray-600 text-sm">Sus guy</p>
+                        </div>
+                    </div> -->
+                    
+                    <!-- Team Member 3 -->
+                    <!-- <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                        <div class="h-48 bg-gray-300 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Team Member" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-navy-blue mb-1">Esi Mensah</h4>
+                            <p class="text-safety-orange text-sm font-medium mb-3">Head of Education</p>
+                            <p class="text-gray-600 text-sm">Develops our safety curriculum and training programs.</p>
+                        </div>
+                    </div> -->
+                    
+                    <!-- Team Member 4 -->
+                    <!-- <div class="bg-white rounded-lg shadow-md overflow-hidden text-center">
+                        <div class="h-48 bg-gray-300 overflow-hidden">
+                            <img src="https://randomuser.me/api/portraits/men/85.jpg" alt="Team Member" class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h4 class="font-bold text-navy-blue mb-1">Caleb Ayihi</h4>
+                            <p class="text-safety-orange text-sm font-medium mb-3">Head of Product Development</p>
+                            <p class="text-gray-600 text-sm">In charge of new products etc.</p>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+            
+            <!-- Partners -->
+            <!-- Our Partners -->
+<div>
+  <h3 class="text-2xl font-bold text-navy-blue mb-8 text-center">Our Partners</h3>
+  <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+    <a href="https://www.npa.gov.gh" target="_blank" rel="noopener">
+    <img src="../public/images/npa.png" alt="National Petroleum Authority" class="h-16 object-contain opacity-80 hover:opacity-100 transition duration-300">
+    </a>
+    <a href="https://www.ghanafireservice.gov.gh" target="_blank" rel="noopener">
+    <img src="../public/images/ghfire.png" alt="Ghana Fire Service" class="h-16 object-contain opacity-80 hover:opacity-100 transition duration-300">
+    </a>
+    <a href="https://www.epa.gov.gh" target="_blank" rel="noopener">
+    <img src="../public/images/epa-logo.png" alt="Environmental Protection Agency" class="h-16 object-contain opacity-80 hover:opacity-100 transition duration-300">
+    </a>
+  </div>
+</div>
+
+    </section>
+
+       <!-- Contact Us -->
+    <section class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold text-navy-blue mb-4">Contact Us</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Have questions or need assistance? We're here to help.</p>
+            </div>
+            
+            <div class="flex flex-col lg:flex-row gap-8">
+                <div class="lg:w-1/2">
+                    <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 h-full">
+                        <h3 class="text-xl font-bold text-navy-blue mb-6">Send Us a Message</h3>
+                        
+                        <form>
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2" for="name">Full Name</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2" for="email">Email Address</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2" for="phone">Phone Number</label>
+                                <input type="tel" id="phone" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue">
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label class="block text-gray-700 mb-2" for="subject">Subject</label>
+                                <select id="subject" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue">
+                                    <option>General Inquiry</option>
+                                    <option>Product Support</option>
+                                    <option>Service Booking</option>
+                                    <option>Safety Education</option>
+                                    <option>Partnership</option>
+				    <option>Complaint</option>
+				    <option>SuperHero Alert lol</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-4">
+    <label class="block text-gray-700 mb-2" for="message">Message</label>
+    <textarea id="message" rows="4" class="w-full px-4 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-light-blue"></textarea>
+</div>
+    <p class="text-xl text-green-500 mb-4" id="messagebox"></p><br>
+<button type="button" onclick="sendHelp()" id="button" class="w-full bg-safety-orange hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full transition duration-300">
+    Send Message
+</button>
+</form>
+</div>
+</div>
+
+<script>
+    function sendHelp(){
+    var name,email,phone,subject,message,m,btn;
+    name=document.querySelector('input#name').value;
+    email=document.querySelector('input#email').value;
+    phone=document.querySelector("input#phone").value;
+    subject=document.querySelector("select#subject").value;
+    message=document.querySelector('textarea#message').value;
+    m=document.querySelector('p#messagebox');
+    btn=document.querySelector('button#button');
+    var obj={
+     Name:name,
+     Email:email,
+     Phone:phone,
+     Subject:subject,
+     Message:message
+    }
+    console.log(phone.length)
+    if(name=='' || phone.length<10){
+      console.log('Failed to send message')
+    }else{
+    fetch('/sendRequest',{
+      method:'POST',
+      headers:{
+        'content-type':'application/json',
+        'status':200
+      },
+      body:JSON.stringify(obj)
+    })
+    .then(response=>response.json())
+    .then((data)=>{
+            if(data && data.message && data.success){
+                btn.style.display='none';
+                console.log(data.message);
+                m.innerText='Your message has been recieved. \n Thank you for your feedback';
+            } else {
+                m.innerText='Error: Your message could not be sent. Please try again later.';
+                m.classList.remove('text-green-500');
+                m.classList.add('text-red-500');
+            }
+    })
+    .catch(err=>console.log(err))
+  }
+  }
+  
+      document.addEventListener('DOMContentLoaded',()=>{
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuToggle && mobileMenu){
+      menuToggle.addEventListener('click',() =>{
+        mobileMenu.classList.toggle('hidden')
+      })
+    }
+  })
+function showPopup(event) {
+    event.preventDefault();
+ 
+    alert("Have to create php server for messages first!");  
+}
+</script>
+
+                
+                <div class="lg:w-1/2">
+                    <div class="bg-white rounded-lg shadow-lg p-6 md:p-8 h-full">
+                        <h3 class="text-xl font-bold text-navy-blue mb-6">Other Ways to Reach Us</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-safety-orange text-white rounded-full w-12 h-12 flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-navy-blue mb-1">Our Office</h4>
+                                    <p class="text-gray-600">15th Floor, Heritage Tower, Ridge, Accra par exemple</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-safety-orange text-white rounded-full w-12 h-12 flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-navy-blue mb-1">Phone</h4>
+                                    <p class="text-gray-600">+233 50 123 4567 (Customer Service)<br>+233 50 765 4321 (Emergency)</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-safety-orange text-white rounded-full w-12 h-12 flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-bold text-navy-blue mb-1">Email</h4>
+                                    <p class="text-gray-600">info@gasafegh.com<br>support@gasafegh.com</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-safety-orange text-white rounded-full w-12 h-12 flex items-center justify-center mr-4 mt-1">
+                                    <i class="fas fa-comments"></i>
+                                </div>
+                                
+                            
+                            <div class="pt-4">
+                                <h4 class="font-bold text-navy-blue mb-3">Follow Us</h4>
+                                <div class="flex space-x-4">
+                                    <a href="#" class="bg-blue-600 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-blue-700 transition duration-300">
+                                        <i class="fab fa-facebook-f"></i>
+                                    </a>
+                                    <a href="#" class="bg-green-500 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-green-600 transition duration-300">
+                                        <i class="fab fa-whatsapp"></i>
+                                    </a>
+                                    <a href="#" class="bg-pink-600 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-pink-700 transition duration-300">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                    <a href="#" class="bg-blue-400 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-blue-500 transition duration-300">
+                                        <i class="fab fa-twitter"></i>
+                                    </a>
+                                    <a href="#" class="bg-red-600 text-white rounded-full w-10 h-10 flex items-center justify-center hover:bg-red-700 transition duration-300">
+                                        <i class="fab fa-youtube"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<div id="map" class="w-full h-64 rounded-lg shadow-lg mb-12"></div>
+ <!-- Footer -->
+  <footer class="bg-navy-blue text-white pt-12 mt-8 pb-6">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <div class="bg-safety-orange p-2 rounded-full">
+              <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+            </div>
+            <div class="text-xl font-bold">GaSafe</div>
+          </div>
+          <p class="text-gray-300 mb-4">
+            Empowering safer homes in Ghana through technology and education.
+          </p>
+          <div class="flex space-x-4">
+            <a href="/" class="text-gray-300 hover:text-white transition duration-300">
+              <i class="fab fa-facebook-f"></i>
+	      <i class="fab fa-twitter"></i>
+	      <i class="fab fa-instagram"></i>
+            </a>
+            <!-- social icons -->
+          </div>
+        </div>
+        <!-- other footer columns -->
+      </div>
+      <p class="text-center text-gray-400">&copy; 2025 GaSafe. All rights reserved.</p>
+    </div>
+  </footer>
+<script>
+      function initMap() {
+        const office = { lat: 5.559025, lng: -0.203350 };
+        const map = new google.maps.Map(document.getElementById("map"), {
+          center: office,
+          zoom: 15,
+        });
+        new google.maps.Marker({
+          position: office,
+          map,
+          title: "GaSafe Venture Office",
+        });
+      }
+    </script>
+    <script
+      src="https://maps.googleapis.com/maps/api/js?key=AIzaSyDHVhWR0jNQNS5qtUf_B8l8sHHDVNIHDQw&callback=initMap"
+      async
+      defer
+    ></script>
+</body>
+</html>

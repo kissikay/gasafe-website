@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Our Product | Protect With GaSafe</title>
+  <!-- Script stuff lol -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+  />
+  <!-- Custom stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- Tailwind config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'safety-orange': '#FF6B35',
+            'navy-blue': '#0A2342',
+            'light-blue': '#1B98E0',
+          },
+        },
+      },
+    }
+  </script>
+  		<link rel="icon" href="favicon.png" type="image/x-icon" />
+</head>
+<body class="flex flex-col min-h-screen">
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <div class="bg-safety-orange p-2 rounded-full">
+            <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+          </div>
+          <a href="/" class="text-xl font-bold text-navy-blue"
+            >GaSafe</a
+          >
+        </div>
+        <div class="hidden md:flex space-x-6">
+          <a
+            href="/"
+            class="text-navy-blue hover:text-safety-orange font-medium"
+            >Home</a
+          >
+          <a
+            href="/product"
+            class="text-safety-orange font-medium"
+            >GaSafe Monitor</a
+          >
+          <a
+            href="/edu"
+            class="text-navy-blue hover:text-safety-orange font-medium"
+            >Education Hub</a
+          >
+          <a
+            href="/serve"
+            class="text-navy-blue hover:text-safety-orange font-medium"
+            >Servicing</a
+          >
+          <a
+            href="/help"
+            class="text-navy-blue hover:text-safety-orange font-medium"
+            >Emergency</a
+          >
+          <a
+            href="/about"
+            class="text-navy-blue hover:text-safety-orange font-medium"
+            >About Us</a
+          >
+        </div>
+        <div class="md:hidden">
+          <button id="menuToggle" class="text-navy-blue focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden mt-4 space-y-2 pb-4">
+        <a
+          href="/"
+          class="block text-navy-blue hover:text-safety-orange font-medium"
+          >Home</a
+        >
+        <a
+          href="/product"
+          class="block text-navy-blue hover:text-safety-orange font-medium"
+          >GaSafe Monitor</a
+        >
+        <a
+          href="/edu"
+          class="block text-navy-blue hover:text-safety-orange font-medium"
+          >Education Hub</a
+        >
+        <a
+          href="/serve"
+          class="block text-navy-blue hover:text-safety-orange font-medium"
+          >Servicing</a
+        >
+        <a
+          href="/help"
+          class="block text-navy-blue hover:text-safety-orange font-medium"
+          >Emergency</a
+        >
+        <a
+          href="/about"
+          class="block text-navy-blue hover:text-safety-orange font-medium"
+          >About Us</a
+        >
+      </div>
+    </div>
+  </nav>
+
+
+  <!-- Product Section -->
+  <section class="container mx-auto px-4 py-12 flex-grow">
+    <div class="text-center mb-12">
+      <h2 class="text-3xl font-bold text-navy-blue mb-4">Our Product</h2>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        24/7 protection against gas leaks with our affordable, easy-to-use monitoring solution.
+      </p>
+    </div>
+
+    <div class="flex flex-col lg:flex-row items-center lg:justify-center gap-16">
+      <div class="lg:w-1/2 w-full">
+        <form action="" >
+          <div class="bg-gray-50 lg:text-lg text-base lg:space-y-7 space-y-4 lg:px-10 p-5 py-12 rounded-lg shadow-md border-l-4 border-safety-orange ">
+          <div class="space-y-2">
+            <label for="fullName" id class="text-gray-700 mb-2">Full Name</label> <br>
+            <input type="text" id="name" class="text-base text-gray-600 border px-4 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+          </div>
+          <div class="space-y-2">
+            <label for="Email" class="text-gray-700 mb-2">Email Address</label> <br>
+            <input type="email" id="email" class="text-base text-gray-600 border px-4 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+          </div>
+          <div class="space-y-2">
+            <label for="tel" class="text-gray-700 mb-2">Phone Number</label> <br>
+            <input type="tel" id="phone" class="text-base text-gray-600 border px-4 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-light-blue" required> 
+          </div>
+
+          <div class="space-y-2">
+            <label for="Region" class="text-gray-700 mb-2">Region</label> <br>
+            <select name="Region" id="region" class="text-base text-gray-600 border px-4 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+              <option value="Greater Accra">Greater Accra</option>
+              <option value="Ashanti">Ashanti</option>
+              <option value="Volta">Volta</option>
+              <option value="Ahafo">Ahafo</option>
+              <option value="Savannah">Savannah</option>
+              <option value="Upper West">Upper West</option>
+              <option value="Upper East">Upper East</option>
+              <option value="Central"> Central</option>
+              <option value="Bono East">Bono East</option>
+              <option value="Eastern">Eastern</option>
+              <option value="Northern">Northern</option>
+              <option value="Oti">Oti</option>
+              <option value="Brong Ahafo">Brong Ahafo</option>
+              <option value="Western">Western</option>
+              <option value="Western North">Western North</option>
+              <option value="North East">North East</option>
+            </select>
+          </div>
+          <div class="space-y-2">
+            <label for="location" class="text-gray-700 mb-2">Location In Region</label> <br>
+            <input type="text"  id="location" class="text-base text-gray-600 border px-4 py-2 rounded-md w-full focus:outline-none focus:ring-2 focus:ring-light-blue" required>
+          </div>
+
+        </div>
+  
+      </div>
+
+      <div class="lg:w-1/2">
+        <div class="mb-6">
+          <h3 class="text-2xl font-bold text-navy-blue mb-3">Features</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start">
+              <div class="bg-safety-orange rounded-full p-1 mr-3 mt-1">
+                <i class="fas fa-check text-white text-xs"></i>
+              </div>
+              <span>MQ5 sensor for accurate gas leak detection</span>
+            </li>
+            <li class="flex items-start">
+              <div class="bg-safety-orange rounded-full p-1 mr-3 mt-1">
+                <i class="fas fa-check text-white text-xs"></i>
+              </div>
+              <span>Loud 85dB alarm alerts you immediately</span>
+            </li>
+            <li class="flex items-start">
+              <div class="bg-safety-orange rounded-full p-1 mr-3 mt-1">
+                <i class="fas fa-check text-white text-xs"></i>
+              </div>
+              <span>Works on both battery and power supply</span>
+            </li>
+            <li class="flex items-start">
+              <div class="bg-safety-orange rounded-full p-1 mr-3 mt-1">
+                <i class="fas fa-check text-white text-xs"></i>
+              </div>
+              <span>Easy setup</span>
+            </li>
+            <li class="flex items-start">
+              <div class="bg-safety-orange rounded-full p-1 mr-3 mt-1">
+                <i class="fas fa-check text-white text-xs"></i>
+              </div>
+              <span>Low maintenance - just replace battery annually</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="bg-gray-50 p-6 rounded-lg mb-6">
+          <h3 class="text-2xl font-bold text-navy-blue mb-3">Pricing</h3>
+          <div class="flex items-end mb-4">
+            <span class="text-4xl font-bold text-safety-orange">GH₵250</span>
+            <span class="text-gray-500 ml-2">or 3 monthly payments of GH₵90</span>
+          </div>
+          <p class="text-gray-600 mb-4">That's less than GH₵1 per day to protect your family! Do you love your family? Then buy it today!</p>
+          <p class="text-xl text-green-500 mb-4" id="messagebox"></p><br>
+         
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button type="button" onclick="purchase()" id="button"
+              class="bg-safety-orange hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full transition duration-300 flex-1"
+            >
+              Buy Now
+            </button>
+            <!-- <button
+              class="border border-safety-orange text-safety-orange hover:bg-orange-50 font-bold py-3 px-6 rounded-full transition duration-300 flex-1"
+            >
+              Add to Cart
+            </button> -->
+          </div>
+        </div>
+      </div>
+      </form>
+    </div>
+
+    <!-- Payment Methods -->
+            <div class="mt-12">
+                <h3 class="text-xl font-bold text-navy-blue mb-4 text-center">We Accept</h3>
+                <div class="flex flex-wrap justify-center gap-6">
+                    <div class="bg-white p-4 rounded-lg shadow-md flex items-center">
+                        <i class="fas fa-money-bill-wave text-3xl text-green-500 mr-3"></i>
+                        <span>Mobile Money</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md flex items-center">
+                        <i class="fab fa-cc-visa text-3xl text-blue-500 mr-3"></i>
+                        <span>Visa</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md flex items-center">
+                        <i class="fab fa-cc-mastercard text-3xl text-red-500 mr-3"></i>
+                        <span>Mastercard</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md flex items-center">
+                        <i class="fas fa-exchange-alt text-3xl text-purple-500 mr-3"></i>
+                        <span>Bank Transfer</span>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md flex items-center">
+                        <i class="fas fa-money-check-alt text-3xl text-orange-500 mr-3"></i>
+                        <span>Cash on Delivery</span>
+                    </div>
+                </div>
+            </div>
+
+               <!-- Delivery Info -->
+            <div class="mt-12 bg-light-blue bg-opacity-10 p-6 rounded-lg">
+                <h3 class="text-xl font-bold text-navy-blue mb-4 text-center">Delivery Information</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center">
+                        <div class="bg-light-blue text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <h4 class="font-bold mb-1">Nationwide Delivery</h4>
+                        <p class="text-gray-600 text-sm">We deliver to all regions in Ghana</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-light-blue text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-shipping-fast"></i>
+                        </div>
+                        <h4 class="font-bold mb-1">2-3 Business Days</h4>
+                        <p class="text-gray-600 text-sm">Fast delivery to major cities</p>
+                    </div>
+                    <div class="text-center">
+                        <div class="bg-light-blue text-white rounded-full w-12 h-12 flex items-center justify-center mx-auto mb-3">
+                            <i class="fas fa-sms"></i>
+                        </div>
+                        <h4 class="font-bold mb-1">SMS/Email Tracking</h4>
+                        <p class="text-gray-600 text-sm">Real-time updates on your order</p>
+                    </div>
+                </div>
+  </section>
+
+<script>
+  function purchase(){
+    var name,email,phone,location,region,m,btn;
+    name=document.querySelector('input#name').value;
+    email=document.querySelector('input#email').value.toString();
+    phone=document.querySelector("input#phone").value;
+    location=document.querySelector("input#location").value;
+    region=document.querySelector('select#region').value;
+    m=document.querySelector('p#messagebox');
+    btn=document.querySelector('button#button');
+    var obj={
+     Name:name,
+     Email:email,
+     Phone:phone,
+     _Location:location,
+     Region:region
+    }
+    console.log(phone.length)
+    if(name=='' || phone.length<10){
+      console.log('puchase failed!')
+    }else{
+    fetch('/buyproduct',{
+      method:'POST',
+      headers:{
+        'content-type':'application/json',
+        'status':200
+      },
+      body:JSON.stringify(obj)
+    })
+    .then(response=>response.json())
+    .then((data)=>{
+      if(data){
+        btn.style.display='none';
+        console.log(data.message);
+        m.innerText='Your purchase is being processed \n Await for our order confirmation call!';
+      }
+    })
+    .catch(err=>console.log(err))
+  }
+  }
+  document.addEventListener('DOMContentLoaded',()=>{
+    // Mobile Menu Toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(menuToggle && mobileMenu){
+      menuToggle.addEventListener('click',() =>{
+        mobileMenu.classList.toggle('hidden')
+      })
+    }
+  })
+</script>
+
+  <!-- Footer -->
+  <footer class="w-full bg-navy-blue text-white py-8">
+  <div class="max-w-7xl mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <div class="bg-safety-orange p-2 rounded-full">
+              <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+            </div>
+            <div class="text-xl font-bold">GaSafe</div>
+          </div>
+          <p class="text-gray-300 mb-4">
+            Empowering safer homes in Ghana through technology and education.
+          </p>
+          <div class="flex space-x-4">
+            <a href="/" class="text-gray-300 hover:text-white transition duration-300">
+              <i class="fab fa-facebook-f"></i>
+	      <i class="fab fa-twitter"></i>
+	      <i class="fab fa-instagram"></i>
+            </a>
+            <!-- social icons -->
+          </div>
+        </div>
+        <!-- other footer columns -->
+      </div>
+      <p class="text-center text-gray-400">&copy; 2025 GaSafe. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>

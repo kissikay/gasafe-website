@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Home | Welcome to GaSafe</title>
+		<!-- Keep these scripts -->
+		<script src="https://cdn.tailwindcss.com"></script>
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+		/>
+		<!-- Custom stylesheet -->
+		<link rel="stylesheet" href="style.css" />
+
+		<!-- Tailwind config -->
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							'safety-orange': '#FF6B35',
+							'navy-blue': '#0A2342',
+							'light-blue': '#1B98E0',
+						},
+					},
+				},
+			};
+		</script>
+		<link rel="icon" href="favicon.png" type="image/x-icon" />
+	</head>
+	<body class="bg-gray-50 flex flex-col min-h-screen">
+		<!-- Navigation -->
+		<nav class="bg-white shadow-md sticky top-0 z-50">
+			<div class="container mx-auto px-4 py-3">
+				<div class="flex justify-between items-center">
+					<div class="flex items-center space-x-2">
+						<div class="bg-safety-orange p-2 rounded-full">
+							<i class="fas fa-fire-extinguisher text-white text-xl"></i>
+						</div>
+						<a href="/" class="text-xl font-bold text-navy-blue"
+							>GaSafe</a
+						>
+					</div>
+					<div class="hidden md:flex space-x-6">
+						<a
+							href="/"
+							class="text-safety-orange hover:text-safety-orange font-medium"
+							>Home</a
+						>
+						<a
+							href="/product"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>GaSafe Monitor</a
+						>
+						<a
+							href="/edu"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Education Hub</a
+						>
+						<a
+							href="/serve"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Servicing</a
+						>
+						<a
+							href="/help"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>Emergency</a
+						>
+						<a
+							href="/about"
+							class="text-navy-blue hover:text-safety-orange font-medium"
+							>About Us</a
+						>
+					</div>
+					<div class="md:hidden">
+						<button id="menuToggle" class="text-navy-blue focus:outline-none">
+							<i class="fas fa-bars text-2xl"></i>
+						</button>
+					</div>
+				</div>
+				<!-- Mobile Menu -->
+				<div id="mobileMenu" class="hidden mt-4 space-y-2 pb-4">
+					<a
+						href="/"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Home</a
+					>
+					<a
+						href="/product"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>GaSafe Monitor</a
+					>
+					<a
+						href="/edu"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Education Hub</a
+					>
+					<a
+						href="/serve"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Servicing</a
+					>
+					<a
+						href="/help"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>Emergency</a
+					>
+					<a
+						href="/about"
+						class="block text-navy-blue hover:text-safety-orange font-medium"
+						>About Us</a
+					>
+				</div>
+			</div>
+		</nav>
+
+		<!-- Hero Section -->
+		<section class="hero-bg text-white py-20 md:py-32">
+			<div class="container mx-auto px-4">
+				<div class="max-w-3xl mx-auto text-center">
+					<h1 class="text-4xl md:text-5xl font-bold mb-6">
+						Seek the Leak: Empowering Safer Homes in Ghana
+					</h1>
+					<p class="text-xl mb-8">
+						Protect your family from gas cylinder hazards with our affordable
+						monitoring solutions and safety education.
+					</p>
+					<div
+						class="flex flex-col md:flex-row justify-center space-y-4 md:space-y-0 md:space-x-4"
+					>
+						<a
+							href="/product"
+							class="bg-safety-orange hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-full transition duration-300"
+						>
+							Buy GaSafe Monitor
+						</a>
+						<a
+							href="/help"
+							class="bg-white hover:bg-gray-100 text-navy-blue font-bold py-3 px-6 rounded-full transition duration-300"
+						>
+							Emergency Steps
+						</a>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Quick Access Cards -->
+		<section class="py-12 bg-gray-50">
+			<div class="container mx-auto px-4">
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+					<!-- Card 1 -->
+					<div
+						class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 border-t-4 border-safety-orange"
+					>
+						<div class="text-3xl text-safety-orange mb-4">
+							<i class="fas fa-exclamation-triangle"></i>
+						</div>
+						<h3 class="text-xl font-bold text-navy-blue mb-2">
+							Emergency Steps
+						</h3>
+						<p class="text-gray-600 mb-4">
+							What to do if you suspect a gas leak in your home.
+						</p>
+						<a
+							href="/help"
+							class="text-safety-orange font-medium hover:underline"
+							>Learn More →</a
+						>
+					</div>
+					<!-- Card 2 -->
+					<div
+						class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 border-t-4 border-navy-blue"
+					>
+						<div class="text-3xl text-navy-blue mb-4">
+							<i class="fas fa-shield-alt"></i>
+						</div>
+						<h3 class="text-xl font-bold text-navy-blue mb-2">
+							Buy GaSafe Monitor
+						</h3>
+						<p class="text-gray-600 mb-4">
+							Affordable 24/7 protection for your family.
+						</p>
+						<a
+							href="product "
+							class="text-navy-blue font-medium hover:underline"
+							>Shop Now →</a
+						>
+					</div>
+					<!-- Card 3 -->
+					<div
+						class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 border-t-4 border-light-blue"
+					>
+						<div class="text-3xl text-light-blue mb-4">
+							<i class="fas fa-tools"></i>
+						</div>
+						<h3 class="text-xl font-bold text-navy-blue mb-2">
+							Book Servicing
+						</h3>
+						<p class="text-gray-600 mb-4">
+							Certified technicians for your gas cylinder maintenance.
+						</p>
+						<a
+							href="serve "
+							class="text-light-blue font-medium hover:underline"
+							>Schedule Now →</a
+						>
+					</div>
+					<!-- Card 4 -->
+					<div
+						class="bg-white p-6 rounded-lg shadow-md hover:shadow-lg transition duration-300 border-t-4 border-green-500"
+					>
+						<div class="text-3xl text-green-500 mb-4">
+							<i class="fas fa-book-open"></i>
+						</div>
+						<h3 class="text-xl font-bold text-navy-blue mb-2">Safety Guides</h3>
+						<p class="text-gray-600 mb-4">
+							Learn how to use gas cylinders safely.
+						</p>
+						<a
+							href="edu "
+							class="text-green-500 font-medium hover:underline"
+							>View Guides →</a
+						>
+					</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Unified Script -->
+		<script>
+			document.addEventListener('DOMContentLoaded', () => {
+				// Mobile Menu Toggle
+				const menuToggle = document.getElementById('menuToggle');
+				const mobileMenu = document.getElementById('mobileMenu');
+				if (menuToggle && mobileMenu) {
+					menuToggle.addEventListener('click', () =>
+						mobileMenu.classList.toggle('hidden'),
+					);
+				}
+
+				// Smooth Scrolling
+				document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+					anchor.addEventListener('click', function (e) {
+						e.preventDefault();
+						const target = document.querySelector(this.getAttribute('href'));
+						if (target) {
+							const headerHeight = document.querySelector('nav').offsetHeight;
+							window.scrollTo({
+								top: target.offsetTop - headerHeight,
+								behavior: 'smooth',
+							});
+						}
+					});
+				});
+			});
+		</script>
+
+		<!-- Footer -->
+		<footer class="bg-navy-blue text-white pt-12 mt-8 pb-6">
+			<div class="container mx-auto px-4">
+				<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+					<div>
+						<div class="flex items-center space-x-2 mb-4">
+							<div class="bg-safety-orange p-2 rounded-full">
+								<i class="fas fa-fire-extinguisher text-white text-xl"></i>
+							</div>
+							<div class="text-xl font-bold">GaSafe</div>
+						</div>
+						<p class="text-gray-300 mb-4">
+							Empowering safer homes in Ghana through technology and education.
+						</p>
+						<div class="flex space-x-4">
+							<a
+								href="gasafe "
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-facebook-f"></i>
+							</a>
+							<a
+								href="#"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-twitter"></i>
+							</a>
+							<a
+								href="#"
+								class="text-gray-300 hover:text-white transition duration-300"
+							>
+								<i class="fab fa-instagram"></i>
+							</a>
+						</div>
+					</div>
+					<!-- Additional footer columns here -->
+				</div>
+				<p class="text-center text-gray-400">
+					&copy; 2025 GaSafe. All rights reserved.
+				</p>
+			</div>
+		</footer>
+	</body>
+</html>

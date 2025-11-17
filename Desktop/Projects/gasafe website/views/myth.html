@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Common Myths</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    tailwind.config = theme: {
+          extend: {
+            colors: {
+              "safety-orange": "#FF6B35",
+              "navy-blue": "#0A2342",
+              "light-blue": "#1B98E0",
+            },
+          },
+        },
+      };
+  </script>
+</head>
+
+<body class="bg-gray-50">
+
+  <!-- Navigation -->
+  <nav class="bg-white shadow-md sticky top-0 z-50">
+    <div class="container mx-auto px-4 py-3">
+      <div class="flex justify-between items-center">
+        <div class="flex items-center space-x-2">
+          <div class="bg-safety-orange p-2 rounded-full">
+            <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+          </div>
+          <a href="/" class="text-xl font-bold text-navy-blue">GaSafe</a>
+        </div>
+
+        <div class="hidden md:flex space-x-6">
+          <a href="/" class="text-navy-blue hover:text-safety-orange font-medium">Home</a>
+          <a href="/product" class="text-navy-blue hover:text-safety-orange font-medium">GaSafe Monitor</a>
+          <a href="/edu" class="text-navy-blue hover:text-safety-orange font-medium">Education Hub</a>
+          <a href="/serve" class="text-navy-blue hover:text-safety-orange font-medium">Servicing</a>
+          <a href="/help" class="text-navy-blue hover:text-safety-orange font-medium">Emergency</a>
+          <a href="/about" class="text-navy-blue hover:text-safety-orange font-medium">About Us</a>
+        </div>
+
+        <div class="md:hidden">
+          <button id="menuToggle" class="text-navy-blue focus:outline-none">
+            <i class="fas fa-bars text-2xl"></i>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="hidden md:hidden mt-4 space-y-2 pb-4">
+        <a href="/" class="block text-navy-blue hover:text-safety-orange font-medium">Home</a>
+        <a href="/product" class="block text-navy-blue hover:text-safety-orange font-medium">GaSafe Monitor</a>
+        <a href="/edu" class="block text-navy-blue hover:text-safety-orange font-medium">Education Hub</a>
+        <a href="/serve" class="block text-navy-blue hover:text-safety-orange font-medium">Servicing</a>
+        <a href="/help" class="block text-navy-blue hover:text-safety-orange font-medium">Emergency</a>
+        <a href="/about" class="block text-navy-blue hover:text-safety-orange font-medium">About Us</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-bg text-white py-20">
+    <div class="container mx-auto px-4 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-6">Gas Safety Myths Debunked</h1>
+      <p class="text-xl">Dangerous misconceptions that put Ghanaian households at risk</p>
+    </div>
+  </section>
+
+  <!-- Myths Grid -->
+  <section class="py-16 bg-gray-50">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+        <!-- Myth 1 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden safety-tip-card">
+          <img src="https://images.unsplash.com/photo-1705694313612-41b9028c4766?q=80&w=1167&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Stones on gas cylinder" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-navy-blue mb-2">Myth: Stones Stop Leaks</h3>
+            <p class="text-gray-600 mb-4">Placing stones on regulators doesn't seal leaks and may damage equipment.</p>
+            <ul class="text-sm text-gray-500 space-y-1 mb-4">
+              <li><i class="fas fa-times text-red-500 mr-2"></i> Doesn't create proper seal</li>
+              <li><i class="fas fa-times text-red-500 mr-2"></i> Can crack the regulator</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Myth 2 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden safety-tip-card">
+          <img src="https://images.unsplash.com/photo-1706043911713-391e022d2bbb?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+            alt="Woman sniffing gas" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-navy-blue mb-2">Myth: Smell Alone Detects Leaks</h3>
+            <p class="text-gray-600 mb-4">Not all leaks produce odour, especially in early stages.</p>
+            <ul class="text-sm text-gray-500 space-y-1 mb-4">
+              <li><i class="fas fa-times text-red-500 mr-2"></i> Odorants can fade over time</li>
+              <li><i class="fas fa-times text-red-500 mr-2"></i> Some leaks are odourless</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Myth 3 -->
+        <div class="bg-white rounded-lg shadow-md overflow-hidden safety-tip-card">
+          <img src="https://images.stockcake.com/public/9/1/9/919f35ca-a2c6-455f-a839-76391b5319f4_large/colorful-gas-cylinders-stockcake.jpg"
+            alt="Old gas cylinder" class="w-full h-48 object-cover" />
+          <div class="p-6">
+            <h3 class="text-xl font-bold text-navy-blue mb-2">Myth: Cylinders Don't Expire</h3>
+            <p class="text-gray-600 mb-4">All LPG cylinders have 10-15 year lifespans.</p>
+            <ul class="text-sm text-gray-500 space-y-1 mb-4">
+              <li><i class="fas fa-times text-red-500 mr-2"></i> Metal fatigue causes risk</li>
+              <li><i class="fas fa-times text-red-500 mr-2"></i> Check stamped expiry date</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Detailed Myth Explanations -->
+  <section class="py-16 bg-white">
+    <div class="container mx-auto px-4 max-w-4xl">
+      <!-- Myth 1 Detail -->
+      <div id="stones-detail" class="mb-16">
+        <h2 class="text-3xl font-bold text-navy-blue mb-4">The Stones on Cylinder Myth</h2>
+        <div class="bg-red-50 border-l-4 border-red-500 p-4 mb-6">
+          <p class="text-red-700">
+            <strong>Why it's dangerous:</strong> This practice causes a number of cylinder-related accidents in Ghana
+          </p>
+        </div>
+        <div class="grid md:grid-cols-2 gap-8">
+          <div>
+            <h3 class="text-xl font-bold text-navy-blue mb-3">What People Believe</h3>
+            <p class="text-gray-600 mb-4">Many think placing heavy objects on the regulator will:</p>
+            <ul class="list-disc pl-6 text-gray-600 space-y-2 mb-6">
+              <li>Stop gas from leaking</li>
+              <li>Create a temporary seal</li>
+              <li>Be safer than doing nothing</li>
+            </ul>
+          </div>
+          <div>
+            <h3 class="text-xl font-bold text-navy-blue mb-3">The Reality</h3>
+            <ul class="list-disc pl-6 text-gray-600 space-y-2">
+              The Reality</h3>
+                        <ul class="list-disc pl-6 text-gray-600 space-y-2">
+                            <li>Forces gas to find other escape routes</li>
+                            <li>Damages regulator threads</li>
+                            <li>Delays proper repairs</li>
+                            <li>Increases explosion risk</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Myth 2 Detail -->
+            <div id="smell-detail" class="mb-16">
+                <h2 class="text-3xl font-bold text-navy-blue mb-4">The Smell Test Myth</h2>
+                <div class="bg-blue-50 border-l-4 border-blue-500 p-4 mb-6">
+                    <p><strong>Fact:</strong> Dangerous leaks can have no detectable odour</p>
+                </div>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-bold text-navy-blue mb-3">Why Smell Fails</h3>
+                        <ul class="list-disc pl-6 text-gray-600 space-y-2">
+                            <li>Odorants degrade over time</li>
+                            <li>Some leaks are too small to smell</li>
+                            <li>Nasal fatigue makes smells disappear</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-bold text-navy-blue mb-3">Safe Detection</h3>
+                        <ul class="list-disc pl-6 text-gray-600 space-y-2">
+                            <li>Use soapy water test monthly</li>
+                            <li>Install a GaSafe detector</li>
+                            <li>Professional inspection every 6 months</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Myth 3 Detail -->
+            <div id="expiry-detail">
+                <h2 class="text-3xl font-bold text-navy-blue mb-4">Cylinder Expiry Myth</h2>
+                <div class="bg-yellow-50 border-l-4 border-yellow-500 p-4 mb-6">
+                    <p><strong>Legal requirement:</strong> NPA recommends cylinder requalification every few years</p>
+                </div>
+                <div class="flex items-start bg-gray-50 p-4 rounded-lg mb-6">
+                    <i class="fas fa-info-circle text-light-blue text-2xl mr-4 mt-1"></i>
+                    <p>Look for the expiry date stamped near the valve (format: MM/YYYY)</p>
+                </div>
+                <table class="w-full border-collapse mb-6">
+                    <thead>
+                        <tr class="bg-navy-blue text-black">
+                            <th class="p-3 text-left">Cylinder Age</th>
+                            <th class="p-3 text-left">Risk Level</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200">
+                            <td class="p-3">0-5 years</td>
+                            <td class="p-3"><span class="bg-green-100 text-green-800 px-2 py-1 rounded">Low</span></td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="p-3">5-10 years</td>
+                            <td class="p-3"><span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded">Medium</span></td>
+                        </tr>
+                        <tr>
+                            <td class="p-3">10+ years</td>
+                            <td class="p-3"><span class="bg-red-100 text-red-800 px-2 py-1 rounded">High</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+        </div>
+    </section>
+
+      <!-- Footer -->
+  <footer class="bg-navy-blue text-white pt-12 mt-8 pb-6">
+    <div class="container mx-auto px-4">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+        <div>
+          <div class="flex items-center space-x-2 mb-4">
+            <div class="bg-safety-orange p-2 rounded-full">
+              <i class="fas fa-fire-extinguisher text-white text-xl"></i>
+            </div>
+            <div class="text-xl font-bold">GaSafe</div>
+          </div>
+          <p class="text-gray-300 mb-4">
+            Empowering safer homes in Ghana through technology and education.
+          </p>
+          <div class="flex space-x-4">
+            <a href="/" class="text-gray-300 hover:text-white transition duration-300">
+              <i class="fab fa-facebook-f"></i>
+	      <i class="fab fa-twitter"></i>
+	      <i class="fab fa-instagram"></i>
+            </a>
+            <!-- social icons -->
+          </div>
+        </div>
+        <!-- other footer columns -->
+      </div>
+      <p class="text-center text-gray-400">&copy; 2025 GaSafe. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
